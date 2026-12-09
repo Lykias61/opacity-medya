@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node scripts/yayin.mjs",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/teklif.py": {
+      "excludeFiles": "{assets/**,logolar/**,videolar/**,dist/**}",
+      "regions": ["fra1"]
+    }
+  }
+}

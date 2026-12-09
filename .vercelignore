@@ -1,0 +1,13 @@
+.env*
+.DS_Store
+__pycache__
+*.sqlite3*
+.git
+dist
+node_modules
+foto*/
+videolar/IMG_0008.MP4
+videolar/IMG_0010.MP4
+videolar/IMG_0009.MP4
+videolar/studyo-seckisi.mp4
+videolar/marka-hikayeleri.mp4
